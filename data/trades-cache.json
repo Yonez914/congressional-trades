@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-21T17:29:16.413Z",
-  "tradeCount": 9290,
+  "lastUpdated": "2026-12-22T15:30:11.981Z",
+  "tradeCount": 9291,
   "trades": [
     {
       "chamber": "House",
@@ -376,6 +376,21 @@
       "disclosureDate": "2026-12-18",
       "transactionDate": "2026-12-11",
       "ptrLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf"
+    },
+    {
+      "chamber": "House",
+      "memberName": "John James",
+      "bioguide": "J000307",
+      "state": "MI",
+      "districtDisplay": "MI-10",
+      "ticker": "ANT",
+      "assetDesc": "ANTHROPIC PBC",
+      "tradeType": "buy",
+      "rawType": "Purchase",
+      "amount": "$1,001 - $15,000",
+      "disclosureDate": "2026-12-18",
+      "transactionDate": "2026-11-19",
+      "ptrLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036884.pdf"
     },
     {
       "chamber": "House",
