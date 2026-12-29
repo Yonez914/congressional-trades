@@ -1,7 +1,22 @@
 {
-  "lastUpdated": "2026-12-24T15:20:27.574Z",
-  "tradeCount": 9366,
+  "lastUpdated": "2026-12-29T16:09:39.979Z",
+  "tradeCount": 9367,
   "trades": [
+    {
+      "chamber": "House",
+      "memberName": "David Taylor",
+      "bioguide": "T000490",
+      "state": "OH",
+      "districtDisplay": "OH-2",
+      "ticker": "MPC",
+      "assetDesc": "Marathon Petroleum Corp",
+      "tradeType": "buy",
+      "rawType": "Purchase",
+      "amount": "$1,001 - $15,000",
+      "disclosureDate": "2026-12-28",
+      "transactionDate": "2026-12-21",
+      "ptrLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038113.pdf"
+    },
     {
       "chamber": "House",
       "memberName": "Dwight Evans",
