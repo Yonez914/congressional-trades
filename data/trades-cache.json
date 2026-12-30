@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-29T16:09:39.979Z",
-  "tradeCount": 9367,
+  "lastUpdated": "2026-12-30T15:49:47.083Z",
+  "tradeCount": 9369,
   "trades": [
     {
       "chamber": "House",
@@ -16,6 +16,36 @@
       "disclosureDate": "2026-12-28",
       "transactionDate": "2026-12-21",
       "ptrLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038113.pdf"
+    },
+    {
+      "chamber": "House",
+      "memberName": "Suzan K. DelBene",
+      "bioguide": "D000617",
+      "state": "WA",
+      "districtDisplay": "WA-1",
+      "ticker": "",
+      "assetDesc": "Black Belt Energy Gas Dist Ala Gas 5.00% Due Oct 1, 2033",
+      "tradeType": "sell",
+      "rawType": "Sale (Full)",
+      "amount": "$250,001 - $500,000",
+      "disclosureDate": "2026-12-28",
+      "transactionDate": "2026-12-14",
+      "ptrLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038077.pdf"
+    },
+    {
+      "chamber": "House",
+      "memberName": "Suzan K. DelBene",
+      "bioguide": "D000617",
+      "state": "WA",
+      "districtDisplay": "WA-1",
+      "ticker": "",
+      "assetDesc": "Texas Mun Gas Acquisition & Supply 5.00% 01/01/2055 Gas Supply REV BDS Ser. 2024",
+      "tradeType": "buy",
+      "rawType": "Purchase",
+      "amount": "$250,001 - $500,000",
+      "disclosureDate": "2026-12-28",
+      "transactionDate": "2026-12-14",
+      "ptrLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038077.pdf"
     },
     {
       "chamber": "House",
