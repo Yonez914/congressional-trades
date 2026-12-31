@@ -1,7 +1,22 @@
 {
-  "lastUpdated": "2026-12-30T15:49:47.083Z",
-  "tradeCount": 9369,
+  "lastUpdated": "2026-12-31T15:56:04.463Z",
+  "tradeCount": 9370,
   "trades": [
+    {
+      "chamber": "Senate",
+      "memberName": "Richard Blumenthal",
+      "bioguide": "B001277",
+      "state": "CT",
+      "districtDisplay": "",
+      "ticker": "INTR",
+      "assetDesc": "INTER & CO INC",
+      "tradeType": "sell",
+      "rawType": "Sale",
+      "amount": "$1,001 - $15,000",
+      "disclosureDate": "2026-12-30",
+      "transactionDate": "2026-11-17",
+      "ptrLink": "https://efdsearch.senate.gov/search/view/ptr/3018731b-fdd3-4f8a-9646-62d4a653b979/"
+    },
     {
       "chamber": "House",
       "memberName": "David Taylor",
