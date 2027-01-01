@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-31T15:56:04.463Z",
-  "tradeCount": 9370,
+  "lastUpdated": "2027-01-01T16:17:53.173Z",
+  "tradeCount": 9371,
   "trades": [
     {
       "chamber": "Senate",
@@ -16,6 +16,21 @@
       "disclosureDate": "2026-12-30",
       "transactionDate": "2026-11-17",
       "ptrLink": "https://efdsearch.senate.gov/search/view/ptr/3018731b-fdd3-4f8a-9646-62d4a653b979/"
+    },
+    {
+      "chamber": "House",
+      "memberName": "Mark Messmer",
+      "bioguide": "M001233",
+      "state": "IN",
+      "districtDisplay": "IN-8",
+      "ticker": "",
+      "assetDesc": "2026 Promissory Note",
+      "tradeType": "exchange",
+      "rawType": "Exchange",
+      "amount": "$500,001 - $1,000,000",
+      "disclosureDate": "2026-12-30",
+      "transactionDate": "2026-12-15",
+      "ptrLink": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038123.pdf"
     },
     {
       "chamber": "House",
